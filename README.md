@@ -38,7 +38,7 @@ AI-Product-Price-Assistant/
 Replace `YOUR-USERNAME` with your GitHub username:
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/AI-Product-Price-Assistant.git
+git clone https://github.com/Nithinchowdary121/AI-Product-Price-Assistant.git
 cd AI-Product-Price-Assistant
 ```
 
