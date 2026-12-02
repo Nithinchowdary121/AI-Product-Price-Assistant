@@ -1,0 +1,27 @@
+[
+  {
+    "name": "HP Laptop",
+    "price_inr": 55000,
+    "description": "HP 15-inch laptop for everyday productivity."
+  },
+  {
+    "name": "Dell Monitor",
+    "price_inr": 12500,
+    "description": "Dell 24-inch Full HD monitor."
+  },
+  {
+    "name": "Logitech Mouse",
+    "price_inr": 799,
+    "description": "Logitech wireless optical mouse."
+  },
+  {
+    "name": "Mechanical Keyboard",
+    "price_inr": 2499,
+    "description": "Compact mechanical keyboard for typing and gaming."
+  },
+  {
+    "name": "Samsung SSD",
+    "price_inr": 4999,
+    "description": "Samsung 500GB solid-state drive."
+  }
+]
